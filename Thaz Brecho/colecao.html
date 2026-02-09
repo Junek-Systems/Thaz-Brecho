@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Coleção | Thaz Brechó</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/colecao.css">
+</head>
+<body>
+    <div id="page-transition"></div>
+    <div class="cursor-hanger"></div>
+
+<header class="topo">
+    <nav>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Thaz Brechó">
+            </a>
+        </div>
+
+        <a href="index.html">Início</a>
+        <a href="colecao.html" class="btn-nav">Coleção</a>
+    </nav>
+</header>
+
+<main class="colecao-container">
+
+    <!-- 🧺 CARRINHO -->
+    <aside class="carrinho">
+        <h3>Sua cesta</h3>
+        <ul id="cart-items"></ul>
+
+        <p class="total">
+            Total: R$ <span id="total">0.00</span>
+        </p>
+
+        <button class="btn" onclick="checkoutWhats()">
+            Finalizar no WhatsApp
+        </button>
+    </aside>
+
+    <!-- 🛍️ PRODUTOS -->
+<section class="produtos premium-grid">
+
+  <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+    <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+      <article class="produto premium">
+    <div class="produto-img">
+      <img src="https://via.placeholder.com/500x650" alt="Jaqueta Jeans">
+    </div>
+
+    <div class="produto-info">
+      <h4>Jaqueta Jeans Vintage</h4>
+      <span class="categoria">Peça única</span>
+      <p class="preco">R$ 89,90</p>
+
+      <div class="acoes-produto">
+        <button onclick="removerQuantidade('Jaqueta Jeans', 89.90)">−</button>
+        <button onclick="adicionarQuantidade('Jaqueta Jeans', 89.90)">+</button>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Thaz Brechó • Todos os direitos reservados</p>
+</footer>
+
+<script src="js/carrinho.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
